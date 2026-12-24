@@ -1,0 +1,28 @@
+#
+# gridID 1
+#
+gridtype  = lonlat
+gridsize  = 25920000
+xsize     = 7200
+ysize     = 3600
+xname     = lon
+xunits    = "m"
+yname     = lat
+yunits    = "m"
+xfirst    = -179.975
+xinc      = 0.05
+yfirst    = 89.975
+yinc      = -0.05
+grid_mapping = spatial_ref
+grid_mapping_name = latitude_longitude
+crs_wkt = 'GEOGCS["WGS 84",DATUM["WGS_1984",SPHEROID["WGS 84",6378137,298.257223563,AUTHORITY["EPSG","7030"]],AUTHORITY["EPSG","6326"]],PRIMEM["Greenwich",0,AUTHORITY["EPSG","8901"]],UNIT["degree",0.0174532925199433,AUTHORITY["EPSG","9122"]],AXIS["Latitude",NORTH],AXIS["Longitude",EAST],AUTHORITY["EPSG","4326"]]'
+semi_major_axis = 6378137.
+semi_minor_axis = 6356752.31424518
+inverse_flattening = 298.257223563
+reference_ellipsoid_name = "WGS 84"
+longitude_of_prime_meridian = 0.
+prime_meridian_name = "Greenwich"
+geographic_crs_name = "WGS 84"
+horizontal_datum_name = "World Geodetic System 1984"
+spatial_ref = 'GEOGCS["WGS 84",DATUM["WGS_1984",SPHEROID["WGS 84",6378137,298.257223563,AUTHORITY["EPSG","7030"]],AUTHORITY["EPSG","6326"]],PRIMEM["Greenwich",0,AUTHORITY["EPSG","8901"]],UNIT["degree",0.0174532925199433,AUTHORITY["EPSG","9122"]],AXIS["Latitude",NORTH],AXIS["Longitude",EAST],AUTHORITY["EPSG","4326"]]'
+GeoTransform = "-180.0 0.05 0.0 90.0 0.0 -0.05"
